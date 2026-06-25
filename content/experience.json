@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "title": "AI Engineer",
+    "company": "Enterprise AI Solutions",
+    "period": "2022 — Present",
+    "description": "Building production AI systems for enterprise automation and intelligent document processing.",
+    "responsibilities": [
+      "LLM Development & Fine-tuning",
+      "AI Agents with LangGraph & CrewAI",
+      "FastAPI Backend Development",
+      "OCR & Document Processing",
+      "RAG Pipeline Architecture",
+      "Prompt Engineering & Optimization",
+      "Enterprise Automation Workflows",
+      "Purchase Order Automation Systems",
+      "TARIC Classification Models"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Data Science Mentor",
+    "company": "Independent",
+    "period": "2021 — Present",
+    "description": "Mentoring aspiring data scientists and AI engineers in building real-world projects.",
+    "responsibilities": [
+      "Mentoring 300+ Students",
+      "Python & Data Science Curriculum",
+      "Machine Learning & Deep Learning",
+      "NLP & Generative AI Training",
+      "Project-Based Learning Guidance",
+      "Career Coaching & Interview Prep"
+    ]
+  }
+]

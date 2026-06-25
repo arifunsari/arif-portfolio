@@ -1,0 +1,27 @@
+[
+  {
+    "year": "2021",
+    "title": "Started Data Science Journey",
+    "description": "Began learning Python, ML fundamentals, and building first data projects."
+  },
+  {
+    "year": "2022",
+    "title": "First AI Engineering Role",
+    "description": "Joined enterprise AI team building LLM-powered automation systems."
+  },
+  {
+    "year": "2023",
+    "title": "Generative AI Specialization",
+    "description": "Deep dive into LangChain, RAG, and multi-agent systems."
+  },
+  {
+    "year": "2024",
+    "title": "300+ Students Mentored",
+    "description": "Expanded mentoring program covering ML, DL, NLP, and GenAI."
+  },
+  {
+    "year": "2025",
+    "title": "Production AI Systems",
+    "description": "Leading enterprise AI automation projects with measurable business impact."
+  }
+]

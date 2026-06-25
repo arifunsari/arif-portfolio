@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "degree": "Bachelor of Technology in Computer Science",
+    "institution": "Engineering University",
+    "period": "2018 — 2022",
+    "description": "Specialized in Machine Learning, Data Structures, and Software Engineering with focus on AI applications."
+  },
+  {
+    "id": "2",
+    "degree": "Full Stack Data Science Certification",
+    "institution": "Industry Program",
+    "period": "2022 — 2023",
+    "description": "Comprehensive program covering Python, ML, DL, NLP, and deployment of data science projects."
+  }
+]

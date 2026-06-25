@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "building-production-rag-systems",
+    "title": "Building Production RAG Systems: Lessons from the Trenches",
+    "excerpt": "Key architectural decisions and pitfalls when deploying Retrieval-Augmented Generation in enterprise environments.",
+    "content": "Retrieval-Augmented Generation has become the backbone of enterprise AI applications. In this article, I share practical lessons from building production RAG systems...\n\n## Architecture Overview\n\nA production RAG system requires careful consideration of chunking strategies, embedding models, vector databases, and retrieval optimization.\n\n## Key Lessons\n\n1. Chunk size matters more than you think\n2. Hybrid search outperforms pure semantic search\n3. Always implement citation tracking\n4. Monitor retrieval quality in production",
+    "category": "LLMs",
+    "tags": ["RAG", "LLM", "Production", "Architecture"],
+    "readingTime": 8,
+    "publishedAt": "2024-11-15"
+  },
+  {
+    "slug": "langgraph-agent-patterns",
+    "title": "LangGraph Agent Patterns for Complex Workflows",
+    "excerpt": "How to design multi-agent systems with LangGraph for reliable, scalable AI automation.",
+    "content": "LangGraph provides powerful primitives for building stateful, multi-step AI agents. Here's how to leverage its patterns effectively...\n\n## Supervisor Pattern\n\nThe supervisor pattern routes tasks to specialized agents based on intent classification.\n\n## State Management\n\nProper state design is critical for agent reliability and debuggability.",
+    "category": "AI",
+    "tags": ["LangGraph", "Agents", "LangChain"],
+    "readingTime": 6,
+    "publishedAt": "2024-10-20"
+  },
+  {
+    "slug": "prompt-engineering-guide",
+    "title": "The Complete Prompt Engineering Guide for Developers",
+    "excerpt": "Systematic approaches to writing effective prompts for LLM applications in production.",
+    "content": "Prompt engineering is both art and science. This guide covers structured prompting techniques that consistently improve LLM output quality...\n\n## Foundation Techniques\n\n- Chain of thought prompting\n- Few-shot examples\n- System prompt design\n- Output formatting constraints",
+    "category": "Prompt Engineering",
+    "tags": ["Prompt Engineering", "LLM", "Best Practices"],
+    "readingTime": 10,
+    "publishedAt": "2024-09-05"
+  }
+]

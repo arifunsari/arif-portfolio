@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "label": "Hackathon Wins",
+    "value": "5+",
+    "icon": "trophy"
+  },
+  {
+    "id": "2",
+    "label": "Students Mentored",
+    "value": "300+",
+    "icon": "users"
+  },
+  {
+    "id": "3",
+    "label": "Talks Delivered",
+    "value": "12+",
+    "icon": "mic"
+  },
+  {
+    "id": "4",
+    "label": "Open Source Contributions",
+    "value": "50+",
+    "icon": "git-branch"
+  }
+]

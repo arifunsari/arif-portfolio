@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. Sarah Chen",
+    "role": "Senior ML Engineer",
+    "company": "TechCorp AI",
+    "content": "Arif's ability to translate complex AI concepts into production systems is exceptional. His RAG pipeline architecture reduced our document processing time by 75%.",
+    "type": "manager"
+  },
+  {
+    "id": "2",
+    "name": "Priya Sharma",
+    "role": "Data Scientist",
+    "company": "Former Mentee",
+    "content": "Arif's mentorship transformed my career. His hands-on approach to teaching ML and GenAI helped me land my dream job as a Data Scientist.",
+    "type": "student"
+  },
+  {
+    "id": "3",
+    "name": "Prof. Rajesh Kumar",
+    "role": "AI Research Lead",
+    "company": "University Research Lab",
+    "content": "Arif demonstrates rare combination of deep technical knowledge and practical engineering skills. His AI agent implementations are among the best I've reviewed.",
+    "type": "mentor"
+  }
+]

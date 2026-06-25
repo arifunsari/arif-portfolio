@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "ai-purchase-order-automation",
+    "title": "AI Purchase Order Automation",
+    "description": "Intelligent document processing system that automates purchase order extraction, validation, and ERP integration using LLMs and OCR.",
+    "longDescription": "A production-grade enterprise automation platform that processes purchase orders with 94% accuracy, reducing manual data entry by 80%.",
+    "thumbnail": "/projects/po-automation.svg",
+    "categories": ["AI", "LLM", "RAG", "FastAPI"],
+    "techStack": ["Python", "FastAPI", "LangChain", "OpenAI", "Tesseract OCR", "PostgreSQL", "Docker"],
+    "features": [
+      "Automated PO extraction from PDFs",
+      "LLM-powered field validation",
+      "ERP system integration",
+      "Real-time processing dashboard",
+      "Multi-format document support"
+    ],
+    "github": "https://github.com/arifansari",
+    "demo": "#",
+    "problem": "Manual purchase order processing was error-prone, time-consuming, and created bottlenecks in the supply chain workflow.",
+    "solution": "Built an AI pipeline combining OCR, LLM extraction, and validation rules to automate end-to-end PO processing with human-in-the-loop fallback.",
+    "challenges": [
+      "Handling varied PO formats from different vendors",
+      "Maintaining high accuracy on handwritten fields",
+      "Integrating with legacy ERP systems"
+    ],
+    "futureImprovements": [
+      "Multi-language support",
+      "Active learning from corrections",
+      "Predictive order analytics"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "taric-classification",
+    "title": "TARIC Classification",
+    "description": "ML-powered customs tariff classification system using NLP to predict TARIC codes from product descriptions.",
+    "longDescription": "Automated customs classification achieving 91% accuracy on product descriptions, saving hours of manual classification work.",
+    "thumbnail": "/projects/taric.svg",
+    "categories": ["AI", "ML", "NLP"],
+    "techStack": ["Python", "Scikit-learn", "Transformers", "FastAPI", "Pandas", "MLflow"],
+    "features": [
+      "NLP-based product classification",
+      "Confidence scoring",
+      "Batch processing API",
+      "Classification audit trail",
+      "Model versioning with MLflow"
+    ],
+    "github": "https://github.com/arifansari",
+    "demo": "#",
+    "problem": "Customs tariff classification requires deep domain expertise and is prone to costly errors in international trade.",
+    "solution": "Trained an NLP classifier on historical classification data with ensemble methods for robust TARIC code prediction.",
+    "challenges": [
+      "Highly imbalanced class distribution",
+      "Evolving tariff regulations",
+      "Ambiguous product descriptions"
+    ],
+    "futureImprovements": [
+      "Fine-tuned transformer models",
+      "Regulatory update automation",
+      "Explainable classification reasoning"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "multi-pdf-chat",
+    "title": "Multi PDF Chat",
+    "description": "RAG-powered chat application that enables conversational querying across multiple PDF documents simultaneously.",
+    "longDescription": "Upload multiple documents and ask questions with cited answers pulled from the most relevant sections across all files.",
+    "thumbnail": "/projects/pdf-chat.svg",
+    "categories": ["AI", "LLM", "RAG"],
+    "techStack": ["Python", "LangChain", "ChromaDB", "OpenAI", "Streamlit", "PyPDF"],
+    "features": [
+      "Multi-document upload",
+      "Semantic search with citations",
+      "Conversation memory",
+      "Document chunk visualization",
+      "Export chat history"
+    ],
+    "github": "https://github.com/arifansari",
+    "demo": "#",
+    "problem": "Research teams struggle to find information scattered across dozens of PDF documents efficiently.",
+    "solution": "Implemented a RAG pipeline with hybrid search and re-ranking for accurate, cited answers from multiple document sources.",
+    "challenges": [
+      "Cross-document context synthesis",
+      "Handling large document collections",
+      "Preventing hallucinated citations"
+    ],
+    "futureImprovements": [
+      "GraphRAG for entity relationships",
+      "Collaborative workspaces",
+      "Auto-generated document summaries"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ai-research-assistant",
+    "title": "AI Research Assistant",
+    "description": "Autonomous research agent that searches, summarizes, and synthesizes information from web and academic sources.",
+    "longDescription": "An AI agent that conducts multi-step research tasks, producing structured reports with verified sources.",
+    "thumbnail": "/projects/research.svg",
+    "categories": ["AI", "LLM", "RAG"],
+    "techStack": ["Python", "LangGraph", "OpenAI", "Tavily", "FastAPI", "React"],
+    "features": [
+      "Multi-step research planning",
+      "Web & academic source search",
+      "Structured report generation",
+      "Source verification",
+      "Research history tracking"
+    ],
+    "github": "https://github.com/arifansari",
+    "demo": "#",
+    "problem": "Manual research is slow and often misses relevant sources across different platforms.",
+    "solution": "Built a LangGraph agent with planning, searching, and synthesis nodes for autonomous research workflows.",
+    "challenges": [
+      "Source reliability assessment",
+      "Managing research context window",
+      "Balancing breadth vs depth"
+    ],
+    "futureImprovements": [
+      "Academic paper integration",
+      "Collaborative research sessions",
+      "Custom research templates"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "langgraph-multi-agent",
+    "title": "LangGraph Multi Agent",
+    "description": "Multi-agent orchestration system where specialized AI agents collaborate to solve complex tasks.",
+    "longDescription": "Demonstrates advanced agent patterns with supervisor routing, tool use, and inter-agent communication.",
+    "thumbnail": "/projects/agents.svg",
+    "categories": ["AI", "LLM"],
+    "techStack": ["Python", "LangGraph", "LangChain", "OpenAI", "FastAPI", "Redis"],
+    "features": [
+      "Supervisor agent routing",
+      "Specialized worker agents",
+      "Shared memory & state",
+      "Tool integration per agent",
+      "Real-time agent monitoring"
+    ],
+    "github": "https://github.com/arifansari",
+    "demo": "#",
+    "problem": "Single-agent systems struggle with complex tasks requiring diverse expertise and parallel processing.",
+    "solution": "Designed a supervisor-worker architecture with LangGraph state machines for coordinated multi-agent execution.",
+    "challenges": [
+      "Agent coordination overhead",
+      "State consistency across agents",
+      "Error recovery in agent chains"
+    ],
+    "futureImprovements": [
+      "Dynamic agent spawning",
+      "Human-in-the-loop checkpoints",
+      "Agent performance analytics"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "movie-recommendation",
+    "title": "Movie Recommendation",
+    "description": "Hybrid recommendation engine combining collaborative filtering and content-based approaches for personalized suggestions.",
+    "longDescription": "ML-powered movie recommender with 87% user satisfaction, blending user behavior and movie metadata features.",
+    "thumbnail": "/projects/movies.svg",
+    "categories": ["ML"],
+    "techStack": ["Python", "Scikit-learn", "Pandas", "Surprise", "Streamlit", "Plotly"],
+    "features": [
+      "Hybrid recommendation algorithm",
+      "User preference profiling",
+      "Similar movie discovery",
+      "Rating prediction",
+      "Interactive dashboard"
+    ],
+    "github": "https://github.com/arifansari",
+    "demo": "#",
+    "problem": "Users face choice overload on streaming platforms without personalized recommendations.",
+    "solution": "Built a hybrid model combining matrix factorization with content-based filtering for cold-start and warm-user scenarios.",
+    "challenges": [
+      "Cold start problem for new users",
+      "Sparsity in rating matrix",
+      "Balancing diversity and relevance"
+    ],
+    "futureImprovements": [
+      "Deep learning embeddings",
+      "Real-time preference updates",
+      "Multi-platform integration"
+    ],
+    "featured": true
+  }
+]
