@@ -1,32 +1,150 @@
-[
-  {
-    "slug": "building-production-rag-systems",
-    "title": "Building Production RAG Systems: Lessons from the Trenches",
-    "excerpt": "Key architectural decisions and pitfalls when deploying Retrieval-Augmented Generation in enterprise environments.",
-    "content": "Retrieval-Augmented Generation has become the backbone of enterprise AI applications. In this article, I share practical lessons from building production RAG systems...\n\n## Architecture Overview\n\nA production RAG system requires careful consideration of chunking strategies, embedding models, vector databases, and retrieval optimization.\n\n## Key Lessons\n\n1. Chunk size matters more than you think\n2. Hybrid search outperforms pure semantic search\n3. Always implement citation tracking\n4. Monitor retrieval quality in production",
-    "category": "LLMs",
-    "tags": ["RAG", "LLM", "Production", "Architecture"],
-    "readingTime": 8,
-    "publishedAt": "2024-11-15"
-  },
-  {
-    "slug": "langgraph-agent-patterns",
-    "title": "LangGraph Agent Patterns for Complex Workflows",
-    "excerpt": "How to design multi-agent systems with LangGraph for reliable, scalable AI automation.",
-    "content": "LangGraph provides powerful primitives for building stateful, multi-step AI agents. Here's how to leverage its patterns effectively...\n\n## Supervisor Pattern\n\nThe supervisor pattern routes tasks to specialized agents based on intent classification.\n\n## State Management\n\nProper state design is critical for agent reliability and debuggability.",
-    "category": "AI",
-    "tags": ["LangGraph", "Agents", "LangChain"],
-    "readingTime": 6,
-    "publishedAt": "2024-10-20"
-  },
-  {
-    "slug": "prompt-engineering-guide",
-    "title": "The Complete Prompt Engineering Guide for Developers",
-    "excerpt": "Systematic approaches to writing effective prompts for LLM applications in production.",
-    "content": "Prompt engineering is both art and science. This guide covers structured prompting techniques that consistently improve LLM output quality...\n\n## Foundation Techniques\n\n- Chain of thought prompting\n- Few-shot examples\n- System prompt design\n- Output formatting constraints",
-    "category": "Prompt Engineering",
-    "tags": ["Prompt Engineering", "LLM", "Best Practices"],
-    "readingTime": 10,
-    "publishedAt": "2024-09-05"
-  }
-]
+// [
+//   {
+//     "slug": "building-production-rag-systems",
+//     "title": "Building Production RAG Systems: Lessons from the Trenches",
+//     "excerpt": "Key architectural decisions and pitfalls when deploying Retrieval-Augmented Generation in enterprise environments.",
+//     "content": "Retrieval-Augmented Generation has become the backbone of enterprise AI applications. In this article, I share practical lessons from building production RAG systems...\n\n## Architecture Overview\n\nA production RAG system requires careful consideration of chunking strategies, embedding models, vector databases, and retrieval optimization.\n\n## Key Lessons\n\n1. Chunk size matters more than you think\n2. Hybrid search outperforms pure semantic search\n3. Always implement citation tracking\n4. Monitor retrieval quality in production",
+//     "category": "LLMs",
+//     "tags": ["RAG", "LLM", "Production", "Architecture"],
+//     "readingTime": 8,
+//     "publishedAt": "2024-11-15"
+//   },
+//   {
+//     "slug": "langgraph-agent-patterns",
+//     "title": "LangGraph Agent Patterns for Complex Workflows",
+//     "excerpt": "How to design multi-agent systems with LangGraph for reliable, scalable AI automation.",
+//     "content": "LangGraph provides powerful primitives for building stateful, multi-step AI agents. Here's how to leverage its patterns effectively...\n\n## Supervisor Pattern\n\nThe supervisor pattern routes tasks to specialized agents based on intent classification.\n\n## State Management\n\nProper state design is critical for agent reliability and debuggability.",
+//     "category": "AI",
+//     "tags": ["LangGraph", "Agents", "LangChain"],
+//     "readingTime": 6,
+//     "publishedAt": "2024-10-20"
+//   },
+//   {
+//     "slug": "prompt-engineering-guide",
+//     "title": "The Complete Prompt Engineering Guide for Developers",
+//     "excerpt": "Systematic approaches to writing effective prompts for LLM applications in production.",
+//     "content": "Prompt engineering is both art and science. This guide covers structured prompting techniques that consistently improve LLM output quality...\n\n## Foundation Techniques\n\n- Chain of thought prompting\n- Few-shot examples\n- System prompt design\n- Output formatting constraints",
+//     "category": "Prompt Engineering",
+//     "tags": ["Prompt Engineering", "LLM", "Best Practices"],
+//     "readingTime": 10,
+//     "publishedAt": "2024-09-05"
+//   }
+// ]
+
+
+{
+  "slug": "enterprise-rag-knowledge-management-system",
+  "title": "Enterprise RAG Knowledge Management System",
+  "excerpt": "An enterprise-grade Retrieval-Augmented Generation (RAG) application that enables users to chat with multiple PDF documents using Google Gemini, LangChain, and FAISS while delivering accurate, context-aware responses.",
+  "category": "Generative AI",
+  "tags": [
+    "RAG",
+    "LangChain",
+    "Gemini",
+    "FAISS",
+    "Streamlit",
+    "LLM"
+  ],
+  "readingTime": 12,
+  "publishedAt": "2025-02-10",
+  "content": "# 🚩 Problem\n\nOrganizations store thousands of pages of documentation, SOPs, manuals, and policies. Searching through these documents manually is time-consuming and often results in inconsistent information.\n\n---\n\n# 🎯 Objective\n\nBuild an AI-powered document assistant capable of understanding multiple PDF files and answering questions with contextual citations while reducing hallucinations.\n\n---\n\n# 🛠 Tech Stack\n\n• Python\n• LangChain\n• Google Gemini 1.5 Flash\n• FAISS\n• HuggingFace Embeddings\n• Streamlit\n• PyPDF\n\n---\n\n# 🏗 Architecture\n\nUser → Streamlit UI → LangChain → PDF Loader → Text Splitter → Embeddings → FAISS Vector Database → Similarity Search → Gemini LLM → Final Response with Citations\n\n---\n\n# ⚡ Challenges\n\n• Handling multiple large PDF files.\n• Maintaining response accuracy.\n• Reducing hallucinations.\n• Optimizing retrieval speed.\n• Preserving document context.\n\n---\n\n# ✅ Solution\n\nImplemented an end-to-end Retrieval-Augmented Generation pipeline using LangChain.\n\nFeatures:\n\n✔ Multi-PDF Upload\n✔ Recursive Text Splitting\n✔ Vector Embeddings\n✔ FAISS Semantic Search\n✔ Citation-Based Answers\n✔ Conversation Memory\n✔ Clean Streamlit Interface\n\n---\n\n# 📈 Technical Improvements\n\n• Improved contextual retrieval using semantic search.\n• Reduced irrelevant responses through optimized chunking.\n• Faster query execution with FAISS indexing.\n• Modular architecture for future scalability.\n• Improved explainability using source citations.\n\n---\n\n# 💼 Business Impact\n\n• Saves time spent searching documentation.\n• Improves employee productivity.\n• Enables AI-powered internal knowledge management.\n• Reduces repetitive support queries.\n\n---\n\n# 📊 Performance Metrics\n\n• Response Time: ~2–3 seconds\n• Vector Database: FAISS\n• Documents Supported: Multiple PDFs\n• Chunk Size: 1000\n• Chunk Overlap: 200\n• Search Method: Semantic Similarity Search\n• LLM: Gemini 1.5 Flash\n\n---\n\n# 📷 Screenshots\n\n• Home Page\n• PDF Upload\n• Chat Interface\n• Retrieved Context\n• Final Response\n\n---\n\n# 🔗 GitHub\n\nhttps://github.com/arifunsari/RAG-Based-Knowledge-Management-System\n\n---\n\n# 🌐 Live Demo\n\nhttps://rag-knowledge-management.streamlit.app\n\n---\n\n# 📄 Learnings\n\n• Retrieval-Augmented Generation Architecture\n• Prompt Engineering\n• Vector Databases\n• Embedding Optimization\n• Production AI System Design\n"
+}
+
+{
+  "slug": "local-deepseek-ai-assistant",
+  "title": "Offline AI Assistant using DeepSeek-R1 & Ollama",
+  "excerpt": "Developed a privacy-first AI assistant running entirely on local hardware using DeepSeek-R1, Ollama, and LangChain.",
+  "category": "LLMs",
+  "tags": [
+    "DeepSeek",
+    "Ollama",
+    "LangChain",
+    "Local LLM"
+  ],
+  "readingTime": 10,
+  "publishedAt": "2025-03-02",
+  "content": "# 🚩 Problem\n\nCloud-based AI systems require internet connectivity and expose sensitive business data to external APIs.\n\n---\n\n# 🎯 Objective\n\nDevelop a fully offline AI assistant capable of answering questions, understanding documents, and assisting developers while keeping all data local.\n\n---\n\n# 🛠 Tech Stack\n\nPython\nOllama\nDeepSeek-R1\nLangChain\nStreamlit\nChromaDB\n\n---\n\n# 🏗 Architecture\n\nUser → Streamlit → LangChain → Ollama → DeepSeek-R1 → Local Response\n\n---\n\n# ⚡ Challenges\n\n• Running LLMs locally.\n• Managing memory consumption.\n• Maintaining response quality.\n• Efficient document indexing.\n\n---\n\n# ✅ Solution\n\nImplemented an offline AI assistant with:\n\n✔ Local Inference\n✔ PDF Chat\n✔ Memory\n✔ Vector Search\n✔ Secure Processing\n\n---\n\n# 📈 Technical Improvements\n\n• Eliminated cloud API dependency.\n• Reduced recurring AI costs.\n• Improved data privacy.\n• Optimized local inference pipeline.\n\n---\n\n# 💼 Business Impact\n\n• Secure enterprise deployment.\n• Offline AI capability.\n• Lower operational costs.\n• Better compliance for sensitive data.\n\n---\n\n# 📊 Performance Metrics\n\n• Local Inference\n• Zero API Cost\n• Private Deployment\n• Multi-document Support\n\n---\n\n# 📷 Screenshots\n\n• Assistant Interface\n• Local Model\n• Document Chat\n\n---\n\n# 🔗 GitHub\n\nhttps://github.com/arifunsari/Local-DeepSeek-LLM-PyBot\n\n---\n\n# 🌐 Live Demo\n\nLocal Deployment\n\n---\n\n# 📄 Learnings\n\n• Local LLM Deployment\n• Ollama\n• Prompt Engineering\n• AI Application Architecture\n"
+}
+
+{
+  "slug": "langgraph-multi-agent-system",
+  "title": "Multi-Agent AI Workflow using LangGraph",
+  "excerpt": "Designed a production-inspired multi-agent architecture with Supervisor, Planner, Research, and Coding agents using LangGraph for autonomous task execution.",
+  "category": "AI Agents",
+  "tags": [
+    "LangGraph",
+    "LangChain",
+    "Agents",
+    "LLM",
+    "Automation"
+  ],
+  "readingTime": 10,
+  "publishedAt": "2025-04-10",
+  "content": "# 🚩 Problem\n\nComplex AI workflows become difficult to manage with a single agent. Different tasks require specialized reasoning, planning, validation, and execution.\n\n---\n\n# 🎯 Objective\n\nDevelop a modular multi-agent architecture capable of coordinating specialized AI agents while maintaining workflow state and reliability.\n\n---\n\n# 🛠 Tech Stack\n\n• Python\n• LangGraph\n• LangChain\n• OpenAI / Gemini\n• FastAPI\n• SQLite Checkpointer\n\n---\n\n# 🏗 Architecture\n\nUser → Supervisor Agent → Planner → Research Agent → Coding Agent → Validation Agent → Final Response\n\n---\n\n# ⚡ Challenges\n\n• Managing workflow state.\n• Agent communication.\n• Error recovery.\n• Persistent memory.\n• Routing tasks dynamically.\n\n---\n\n# ✅ Solution\n\n✔ Supervisor Agent\n✔ State Management\n✔ Conditional Routing\n✔ Persistent Checkpointing\n✔ Human-in-the-loop\n✔ Modular Agent Design\n\n---\n\n# 📈 Technical Improvements\n\n• Improved workflow reliability.\n• Reduced execution failures.\n• Modular architecture.\n• Easier debugging.\n• Better scalability.\n\n---\n\n# 💼 Business Impact\n\n• Automates repetitive AI workflows.\n• Faster complex task execution.\n• Easy future expansion.\n• Enterprise-ready AI orchestration.\n\n---\n\n# 📊 Performance Metrics\n\n• Persistent Workflow State\n• Multi-Agent Collaboration\n• Checkpoint Recovery\n• Modular Architecture\n\n---\n\n# 📷 Screenshots\n\nSupervisor Workflow\nGraph Visualization\nAgent Execution\n\n---\n\n# 🔗 GitHub\n\nhttps://github.com/arifunsari/MULTI_AGENT_SYSTEM_WITH_LangGraph_MCP_ADAPTERS\n\n---\n\n# 🌐 Live Demo\n\nComing Soon\n\n---\n\n# 📄 Learnings\n\nState Management\nAgent Collaboration\nWorkflow Orchestration\nCheckpointing\nProduction AI Design"
+}
+
+{
+  "slug": "brain-tumor-classification",
+  "title": "Brain Tumor Classification using Deep Learning",
+  "excerpt": "Developed a CNN-based medical image classification system capable of identifying multiple brain tumor types from MRI scans.",
+  "category": "Deep Learning",
+  "tags": [
+    "CNN",
+    "TensorFlow",
+    "Medical AI",
+    "Computer Vision"
+  ],
+  "readingTime": 8,
+  "publishedAt": "2024-12-15",
+  "content": "# 🚩 Problem\n\nManual diagnosis of MRI scans is time-consuming and requires expert radiologists.\n\n---\n\n# 🎯 Objective\n\nDevelop a deep learning model capable of classifying brain tumors from MRI images.\n\n---\n\n# 🛠 Tech Stack\n\nPython\nTensorFlow\nKeras\nOpenCV\nNumPy\nMatplotlib\n\n---\n\n# 🏗 Architecture\n\nMRI Image → Preprocessing → CNN → Classification → Prediction\n\n---\n\n# ⚡ Challenges\n\nClass imbalance.\nImage preprocessing.\nOverfitting.\nLimited dataset.\n\n---\n\n# ✅ Solution\n\n✔ CNN Model\n✔ Image Augmentation\n✔ Batch Normalization\n✔ Dropout\n✔ Early Stopping\n\n---\n\n# 📈 Technical Improvements\n\nImproved model generalization.\nReduced overfitting.\nOptimized preprocessing pipeline.\n\n---\n\n# 💼 Business Impact\n\nSupports medical professionals.\nFaster preliminary diagnosis.\nEducational healthcare application.\n\n---\n\n# 📊 Performance Metrics\n\nDataset: Multi-Class MRI\nFramework: TensorFlow\nPrediction: Real-Time\n\n---\n\n# 📷 Screenshots\n\nTraining Curves\nPrediction UI\nConfusion Matrix\n\n---\n\n# 🔗 GitHub\n\nhttps://github.com/arifunsari/Brain_Cancer_Classification\n\n---\n\n# 🌐 Live Demo\n\nStreamlit Deployment\n\n---\n\n# 📄 Learnings\n\nCNN\nTransfer Learning\nMedical Image Processing\nModel Evaluation"
+}
+
+{
+  "slug": "movie-recommendation-system",
+  "title": "Content-Based Movie Recommendation System",
+  "excerpt": "Built a recommendation engine using cosine similarity and NLP techniques to suggest movies based on user preferences.",
+  "category": "Machine Learning",
+  "tags": [
+    "Recommendation System",
+    "NLP",
+    "Scikit-Learn",
+    "Streamlit"
+  ],
+  "readingTime": 7,
+  "publishedAt": "2024-11-01",
+  "content": "# 🚩 Problem\n\nUsers struggle to discover relevant movies among thousands of available options.\n\n---\n\n# 🎯 Objective\n\nRecommend similar movies based on content similarity instead of popularity.\n\n---\n\n# 🛠 Tech Stack\n\nPython\nPandas\nScikit-learn\nNLTK\nStreamlit\nTMDB API\n\n---\n\n# 🏗 Architecture\n\nDataset → Feature Engineering → TF-IDF → Cosine Similarity → Recommendation Engine\n\n---\n\n# ⚡ Challenges\n\nFeature extraction.\nHigh-dimensional vectors.\nRecommendation quality.\n\n---\n\n# ✅ Solution\n\n✔ TF-IDF\n✔ Cosine Similarity\n✔ Metadata Processing\n✔ Interactive UI\n\n---\n\n# 📈 Technical Improvements\n\nFast recommendations.\nEfficient similarity search.\nClean user experience.\n\n---\n\n# 💼 Business Impact\n\nImproves user engagement.\nPersonalized recommendations.\nBetter content discovery.\n\n---\n\n# 📊 Performance Metrics\n\nMovies Indexed: 5000+\nRecommendation Time: <1 sec\n\n---\n\n# 📷 Screenshots\n\nHome Page\nRecommendation Results\n\n---\n\n# 🔗 GitHub\n\nhttps://github.com/arifunsari/movie-recommender-system\n\n---\n\n# 🌐 Live Demo\n\nStreamlit Cloud\n\n---\n\n# 📄 Learnings\n\nRecommendation Systems\nFeature Engineering\nSimilarity Search"
+}
+
+{
+  "slug": "ocr-rag-notes-assistant",
+  "title": "AI Notes Assistant with OCR & Retrieval-Augmented Generation",
+  "excerpt": "Built an AI-powered note assistant capable of extracting text from scanned PDFs and handwritten notes before enabling semantic search with RAG.",
+  "category": "Generative AI",
+  "tags": [
+    "OCR",
+    "RAG",
+    "EasyOCR",
+    "FAISS",
+    "LangChain"
+  ],
+  "readingTime": 9,
+  "publishedAt": "2025-05-01",
+  "content": "# 🚩 Problem\n\nMost AI chat systems cannot understand handwritten notes or scanned documents.\n\n---\n\n# 🎯 Objective\n\nExtract text using OCR and enable intelligent semantic search across handwritten and scanned documents.\n\n---\n\n# 🛠 Tech Stack\n\nPython\nEasyOCR\nPyMuPDF\nFAISS\nLangChain\nSentence Transformers\n\n---\n\n# 🏗 Architecture\n\nPDF/Image → OCR → Text Cleaning → Embeddings → FAISS → LLM Response\n\n---\n\n# ⚡ Challenges\n\nPoor OCR quality.\nHandwriting recognition.\nLarge PDF processing.\nMemory optimization.\n\n---\n\n# ✅ Solution\n\n✔ OCR Pipeline\n✔ Text Cleaning\n✔ Embeddings\n✔ Vector Search\n✔ AI Question Answering\n\n---\n\n# 📈 Technical Improvements\n\nImproved document understanding.\nSemantic retrieval.\nReduced manual searching.\n\n---\n\n# 💼 Business Impact\n\nDigitizes handwritten knowledge.\nImproves accessibility.\nAccelerates document search.\n\n---\n\n# 📊 Performance Metrics\n\nOCR Engine: EasyOCR\nVector DB: FAISS\nEmbedding: Sentence Transformers\n\n---\n\n# 📷 Screenshots\n\nOCR Results\nRetrieved Chunks\nAI Answers\n\n---\n\n# 🔗 GitHub\n\nPrivate Repository\n\n---\n\n# 🌐 Live Demo\n\nLocal Deployment\n\n---\n\n# 📄 Learnings\n\nOCR\nDocument AI\nSemantic Search\nVector Databases"
+}
+
+{
+  "slug": "ai-engineer-portfolio",
+  "title": "Personal AI Engineer Portfolio",
+  "excerpt": "Designed and developed a responsive portfolio showcasing AI projects, certifications, experience, technical blogs, and professional achievements.",
+  "category": "Web Development",
+  "tags": [
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Portfolio"
+  ],
+  "readingTime": 5,
+  "publishedAt": "2025-06-20",
+  "content": "# 🚩 Problem\n\nRecruiters often spend less than a minute reviewing resumes, making it difficult to showcase technical depth through a traditional CV.\n\n---\n\n# 🎯 Objective\n\nCreate a modern portfolio that highlights AI engineering skills, projects, architecture, certifications, and real-world experience in a professional format.\n\n---\n\n# 🛠 Tech Stack\n\nNext.js\nReact\nTypeScript\nTailwind CSS\nVercel\nJSON Data Management\n\n---\n\n# 🏗 Architecture\n\nNext.js → Components → JSON Content → Responsive UI → Vercel Deployment\n\n---\n\n# ⚡ Challenges\n\nResponsive layout.\nPerformance optimization.\nProject presentation.\nContent management.\n\n---\n\n# ✅ Solution\n\n✔ Responsive Design\n✔ Dynamic JSON Content\n✔ Project Showcase\n✔ Certifications\n✔ Timeline\n✔ Dark Mode\n\n---\n\n# 📈 Technical Improvements\n\nOptimized loading speed.\nImproved SEO.\nReusable components.\nClean architecture.\n\n---\n\n# 💼 Business Impact\n\nProfessional personal branding.\nBetter recruiter engagement.\nHigher project visibility.\nCentralized professional profile.\n\n---\n\n# 📊 Performance Metrics\n\nFramework: Next.js\nDeployment: Vercel\nResponsive: Mobile/Desktop\n\n---\n\n# 📷 Screenshots\n\nLanding Page\nProjects\nTimeline\nContact\n\n---\n\n# 🔗 GitHub\n\nhttps://github.com/arifunsari/arif-portfolio\n\n---\n\n# 🌐 Live Demo\n\nhttps://arif-portfolio-psi.vercel.app\n\n---\n\n# 📄 Learnings\n\nModern React\nPortfolio Design\nDeployment\nPerformance Optimization"
+}
+

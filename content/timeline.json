@@ -1,27 +1,27 @@
 [
   {
-    "year": "2021",
-    "title": "Started Data Science Journey",
-    "description": "Began learning Python, ML fundamentals, and building first data projects."
-  },
-  {
-    "year": "2022",
-    "title": "First AI Engineering Role",
-    "description": "Joined enterprise AI team building LLM-powered automation systems."
+    "year": "2020",
+    "title": "Started B.Tech in AI & ML",
+    "description": "Began Bachelor of Technology in Computer Science with specialization in Artificial Intelligence & Machine Learning at Dr. A.P.J. Abdul Kalam Technical University."
   },
   {
     "year": "2023",
-    "title": "Generative AI Specialization",
-    "description": "Deep dive into LangChain, RAG, and multi-agent systems."
+    "title": "Explored Data Science & Machine Learning",
+    "description": "Built a strong foundation in Python, SQL, Data Analysis, Machine Learning, Deep Learning, and Computer Vision through academic projects and self-learning."
   },
   {
     "year": "2024",
-    "title": "300+ Students Mentored",
-    "description": "Expanded mentoring program covering ML, DL, NLP, and GenAI."
+    "title": "Graduated & Specialized in Generative AI",
+    "description": "Completed B.Tech and pursued Full Stack Data Science & Agentic AI training at Naresh IT, gaining hands-on experience with LLMs, LangChain, RAG, AI Agents, and real-world AI applications."
   },
   {
     "year": "2025",
-    "title": "Production AI Systems",
-    "description": "Leading enterprise AI automation projects with measurable business impact."
+    "title": "Data Science Mentor",
+    "description": "Joined Naresh IT as a Data Science Mentor, guiding 300+ students in Python, SQL, Machine Learning, Deep Learning, NLP, Generative AI, and helping them build industry-ready projects."
+  },
+  {
+    "year": "2025",
+    "title": "Built End-to-End AI Projects",
+    "description": "Developed production-inspired AI applications including RAG systems, LangGraph multi-agent workflows, local LLM assistants, OCR-powered document intelligence, and deployed AI solutions using Streamlit and FastAPI."
   }
 ]

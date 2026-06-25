@@ -8,18 +8,18 @@
   ],
   "tagline": "I build intelligent AI systems using LLMs, Machine Learning, Retrieval-Augmented Generation, AI Agents, and Enterprise Automation.",
   "bio": "I'm an AI Engineer and Data Scientist passionate about building production-grade intelligent systems. With expertise spanning LLM development, RAG pipelines, AI agents, and enterprise automation, I transform complex business problems into scalable AI solutions. I specialize in LangChain, LangGraph, FastAPI, and prompt engineering, delivering end-to-end AI applications from concept to deployment.",
-  "email": "arif.ansari@example.com",
+  "email": "arifcse2024@gmail.com",
   "location": "India",
   "resumeUrl": "/resume.pdf",
   "social": {
-    "github": "https://github.com/arifansari",
-    "linkedin": "https://linkedin.com/in/arifansari",
+    "github": "https://github.com/arifunsari",
+    "linkedin": "https://www.linkedin.com/in/arif-ansari-",
     "twitter": "https://twitter.com/arifansari"
   },
   "stats": {
     "projects": 15,
     "studentsMentored": 300,
-    "yearsExperience": 3,
-    "technologies": 25
+    "yearsExperience": 2,
+    "technologies": 17
   }
 }
